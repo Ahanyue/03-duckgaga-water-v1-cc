@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>防溺水六不准 | 小鸭嘎嘎公益</title>
+<meta name="description" content="小鸭嘎嘎公益出品：防溺水六不准知识互动页，六条国家标准规则、正确施救方法、紧急求助电话，附家长教师版可打印资料。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<!--
+  品牌 Token 摘要（DUCK GAGA 小鸭嘎嘎）：
+  主色 #F5E400 柠檬黄 · 辅助色 粉#FF8FA8 / 蓝#6EC9F5 / 薄荷绿#7FDBB5 · 警示色 #FF5A4E
+  字体：拉丁词标用 Baloo 2（粗圆体），中文沿用系统圆体字重呼应品牌手绘粗描边气质
+  圆角 8/16/24 · 描边统一 4px · 动效 standard/decelerate/accelerate 三组 easing
+  吉祥物：使用 DUCK GAGA 官方 logo 原图（assets/duck-logo.png），仅通过 transform 整体缩放/位移/旋转表达状态，不改画面本身
+-->
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <div class="brand-mark">
+      <span class="duck duck--logo" aria-hidden="true">
+        <img src="assets/duck-logo.png" alt="">
+      </span>
+      <span>
+        DUCK GAGA
+        <small>小鸭嘎嘎公益</small>
+      </span>
+    </div>
+    <nav class="site-nav">
+      <a href="#rules">六不准</a>
+      <a href="#rescue">遇到险情</a>
+      <a href="#about">关于我们</a>
+    </nav>
+    <a class="btn btn--ghost btn--sm" href="handout.html" target="_blank" rel="noopener">家长/教师资料 ↓</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero__copy">
+        <span class="hero__eyebrow">小鸭嘎嘎公益 · 儿童安全课</span>
+        <h1>防溺水<br><em>六不准</em>，一条都不能忘</h1>
+        <p class="lede">每年夏天，溺水都是威胁孩子生命安全的头号意外。这六条规则不是用来考试的，是用来保命的——花两分钟，和小鸭一起读完它。</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#rules">开始学六不准</a>
+          <a class="btn btn--ghost" href="#rescue">遇到险情怎么办</a>
+        </div>
+        <div class="scroll-cue"><span class="scroll-cue__dot"></span> 向下滑动，逐条解锁</div>
+      </div>
+      <div class="hero__stage">
+        <span class="duck" data-mood="happy" aria-hidden="true">
+          <img src="assets/duck-logo.png" alt="">
+          <span class="duck__shadow"></span>
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 六不准 ============ -->
+  <section id="rules">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__kicker">国家标准 · 六不准</span>
+        <h2>点开每一条，看看它到底在说什么</h2>
+        <p>这是全国中小学通用的防溺水安全规则。点一下卡片，展开详细说明——讲给自己听一遍，也是讲给朋友听一遍。</p>
+        <div class="rule-progress">
+          <span class="rule-progress__bar"><span class="rule-progress__fill" id="rule-progress-fill"></span></span>
+          <span class="rule-progress__label" id="rule-progress-label">已读 0 / 6</span>
+        </div>
+      </div>
+
+      <div class="rule-grid">
+
+        <article class="rule-card reveal" tabindex="0" role="button" aria-expanded="false">
+          <span class="rule-card__index"><span class="rc-num">1</span><span class="rc-check">✓</span></span>
+          <h3>不准私自下水游泳</h3>
+          <div class="rule-card__detail"><div><p>没有大人在场同意和陪同时，任何理由都不能独自下水——哪怕只是"就下去一下"。绝大多数溺水事故，都发生在"就一下"里。</p></div></div>
+          <span class="rule-card__toggle">点击展开 +</span>
+        </article>
+
+        <article class="rule-card reveal" tabindex="0" role="button" aria-expanded="false">
+          <span class="rule-card__index"><span class="rc-num">2</span><span class="rc-check">✓</span></span>
+          <h3>不准擅自与他人结伴游泳</h3>
+          <div class="rule-card__detail"><div><p>同学朋友一起去，没有家长或老师带领，同样算私自下水。伙伴之间没有专业急救能力，出事时往往互相都救不了。</p></div></div>
+          <span class="rule-card__toggle">点击展开 +</span>
+        </article>
+
+        <article class="rule-card reveal" tabindex="0" role="button" aria-expanded="false">
+          <span class="rule-card__index"><span class="rc-num">3</span><span class="rc-check">✓</span></span>
+          <h3>不准在无家长或教师带领下游泳</h3>
+          <div class="rule-card__detail"><div><p>正规游泳场所也需要有负责任的成年人带领和看护，不能只靠"有救生员"就放心大意——救生员看的是整片水域，不是你一个人。</p></div></div>
+          <span class="rule-card__toggle">点击展开 +</span>
+        </article>
+
+        <article class="rule-card reveal" tabindex="0" role="button" aria-expanded="false">
+          <span class="rule-card__index"><span class="rc-num">4</span><span class="rc-check">✓</span></span>
+          <h3>不准到无安全设施、无救护人员的水域游泳</h3>
+          <div class="rule-card__detail"><div><p>河道、水库、鱼塘、废弃采石场这些地方，看着平静，水下可能暗流、深坑、水草缠绕，一旦出事，没有人能第一时间救援。</p></div></div>
+          <span class="rule-card__toggle">点击展开 +</span>
+        </article>
+
+        <article class="rule-card reveal" tabindex="0" role="button" aria-expanded="false">
+          <span class="rule-card__index"><span class="rc-num">5</span><span class="rc-check">✓</span></span>
+          <h3>不准到不熟悉的水域游泳</h3>
+          <div class="rule-card__detail"><div><p>不知道水深、水温、水底情况的地方，风险无法预判。"看起来很浅"和"其实很浅"是两回事，很多悲剧就差在这一点侥幸心理上。</p></div></div>
+          <span class="rule-card__toggle">点击展开 +</span>
+        </article>
+
+        <article class="rule-card reveal" tabindex="0" role="button" aria-expanded="false">
+          <span class="rule-card__index"><span class="rc-num">6</span><span class="rc-check">✓</span></span>
+          <h3>不准擅自下水施救</h3>
+          <div class="rule-card__detail"><div><p>看到有人溺水，不会游泳的人绝对不能自己跳下去救——每年都有因为盲目施救，最后两个人都遇险的悲剧。正确的做法看下一节。</p></div></div>
+          <span class="rule-card__toggle">点击展开 +</span>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 施救方法 ============ -->
+  <section id="rescue" class="section--alt">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__kicker">遇到险情</span>
+        <h2>看到有人溺水，该怎么做？</h2>
+        <p>记住三个字：<strong>叫、伸、抛</strong>。不会游泳的人，绝不下水施救——这不是胆小，是常识。</p>
+      </div>
+
+      <div class="rescue-banner reveal">
+        <span class="duck" data-mood="alert" aria-hidden="true">
+          <img src="assets/duck-logo.png" alt="">
+          <span class="duck__shadow"></span>
+        </span>
+        <span>不会水，绝不擅自下水施救——先保护好自己，才能真正帮到别人。</span>
+      </div>
+
+      <div class="rescue-steps">
+        <div class="rescue-step">
+          <div class="rescue-step__glyph">叫</div>
+          <h3>大声呼救</h3>
+          <p>立刻大喊"有人溺水了"，呼叫周围大人帮忙，同时拨打 <strong>110 / 119</strong> 求救，说清楚具体位置。</p>
+        </div>
+        <div class="rescue-step">
+          <div class="rescue-step__glyph">伸</div>
+          <h3>伸出长物</h3>
+          <p>用竹竿、树枝、绳子、衣服等长条物伸给溺水者抓握，把人拉向岸边，自己保持重心稳定不被拖下水。</p>
+        </div>
+        <div class="rescue-step">
+          <div class="rescue-step__glyph">抛</div>
+          <h3>抛投漂浮物</h3>
+          <p>把救生圈、泡沫板、空塑料瓶等能漂浮的东西抛向溺水者，帮助其在等待专业救援时浮在水面上。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 紧急电话 ============ -->
+  <section id="emergency">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__kicker">紧急求助</span>
+        <h2>记住这三个号码</h2>
+        <p>手机点击号码即可直接拨打，关键时刻不要犹豫。</p>
+      </div>
+      <div class="call-grid">
+        <a class="call-tile reveal" href="tel:110">
+          <div class="call-tile__num">110</div>
+          <div class="call-tile__label">报警求助</div>
+          <div class="call-tile__desc">协调警力到场，组织救援力量</div>
+        </a>
+        <a class="call-tile reveal" href="tel:119">
+          <div class="call-tile__num">119</div>
+          <div class="call-tile__label">消防救援</div>
+          <div class="call-tile__desc">专业水域救援装备与人员</div>
+        </a>
+        <a class="call-tile reveal" href="tel:120">
+          <div class="call-tile__num">120</div>
+          <div class="call-tile__label">医疗急救</div>
+          <div class="call-tile__desc">溺水者救起后的紧急医疗处置</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 家长教师资料 ============ -->
+  <section class="section--alt">
+    <div class="container">
+      <div class="handout-cta reveal">
+        <div>
+          <h2>写给家长和老师</h2>
+          <p>这份知识孩子需要反复听、反复讲。我们准备了一份可打印的详细版资料，方便用于班会宣讲，或转发给其他家长。</p>
+          <ul class="handout-cta__list">
+            <li>六不准完整条文 + 详细解读</li>
+            <li>叫 · 伸 · 抛 施救图解</li>
+            <li>紧急电话与求助流程</li>
+          </ul>
+          <a class="btn btn--primary" href="handout.html" target="_blank" rel="noopener">打开可打印资料 →</a>
+        </div>
+        <div class="hero__stage">
+          <span class="duck" data-mood="worried" aria-hidden="true">
+            <img src="assets/duck-logo.png" alt="">
+            <span class="duck__shadow"></span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 关于我们 ============ -->
+  <section id="about">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__kicker">关于我们</span>
+        <h2>了解小鸭嘎嘎</h2>
+        <p>这份安全知识由谁在做、为什么做——花一分钟认识一下我们。</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card reveal-left">
+          <span class="duck duck--logo about-card__duck" aria-hidden="true">
+            <img src="assets/duck-logo.png" alt="">
+          </span>
+          <p class="about-card__en">HELLO I'M GAGA</p>
+          <p class="about-card__tag">LITTLE DUCKIE BIG VOICE</p>
+        </div>
+        <div class="about-copy reveal-right">
+          <p>深圳市小鸭嘎嘎公益文化促进中心，是一家由青年人联合发起的非营利机构，长期关注儿童健康成长与环境保护，致力于以轻松、有趣、可参与的方式传播公益知识——防溺水安全教育，正是我们持续在做的公益项目之一。</p>
+          <div class="about-stats">
+            <div><b><span class="count-up" data-count="10">0</span>+</b><span>资助非营利机构</span></div>
+            <div><b><span class="count-up" data-count="4">0</span>年+</b><span>公益实践</span></div>
+            <div><b>&infin;</b><span>快乐公益</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-cta">
+      <span class="duck about-cta__duck" data-mood="happy" aria-hidden="true">
+        <img src="assets/duck-logo.png" alt="">
+      </span>
+      <div class="container about-cta__inner reveal">
+        <h3>和嘎嘎一起，做安全小卫士</h3>
+        <p>分享给身边的人，让更多小朋友学会保护自己</p>
+        <div class="about-cta__actions">
+          <button class="btn btn--dark" id="share-btn" type="button">分享给朋友</button>
+          <a class="btn btn--ghost-dark" href="https://www.duckgaga.org" target="_blank" rel="noopener">访问官网</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div class="footer-col footer-col--brand">
+      <div class="brand-mark">
+        <span class="duck duck--logo" aria-hidden="true">
+          <img src="assets/duck-logo.png" alt="">
+        </span>
+        <span>DUCK GAGA <small>小鸭嘎嘎公益</small></span>
+      </div>
+      <p>深圳市小鸭嘎嘎公益文化促进中心 — 充满活力、由青年人联合发起的非营利机构，致力于传播创新公益文化，帮助一些人，影响更多人。</p>
+    </div>
+    <div class="footer-col">
+      <h4>联系方式</h4>
+      <ul class="footer-contact">
+        <li>电话：<a href="tel:075582762819">0755 82762819</a></li>
+        <li>邮箱：<a href="mailto:duckgaga365@163.com">duckgaga365@163.com</a></li>
+        <li>网址：<a href="https://www.duckgaga.org" target="_blank" rel="noopener">www.duckgaga.org</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>关注我们</h4>
+      <ul class="footer-contact">
+        <li>微信公众号：小鸭嘎嘎</li>
+        <li>微博：小鸭嘎嘎微公益</li>
+      </ul>
+      <p class="footer-en">LITTLE DUCKIE BIG VOICE</p>
+    </div>
+  </div>
+  <div class="site-footer__bottom">
+    <div class="container site-footer__bottom-inner">
+      <span>&copy; <span id="copyright-year"></span> 深圳市小鸭嘎嘎公益文化促进中心. All Rights Reserved.</span>
+      <span>防溺水安全教育专题 · 与嘎嘎一起守护生命</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
